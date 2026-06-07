@@ -1,0 +1,43 @@
+# Keil MDK / ARMCC build outputs
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.iex
+*.dep
+*.axf
+*.hex
+*.htm
+*.lnp
+*.sct
+*.map
+*.build_log.htm
+
+# IDE personal settings
+*.uvguix.*
+*.uvoptx
+*.uvprojx~*
+
+# Debug config
+DebugConfig/
+
+# JLink / debugger logs
+JLinkLog.txt
+JLinkSettings.ini
+
+# Font generation tools (for reference only, not needed for build)
+my_lib/font/bdf2c.exe
+my_lib/font/otf2bdf.exe
+my_lib/font/ttf2c.exe
+my_lib/font/ttf2c.core.dll
+my_lib/font/ttfttc/
+my_lib/font/.map
+
+# Windows
+*.cmd
+
+# Editor / backup files
+*~
+*.swp
+*.swo
